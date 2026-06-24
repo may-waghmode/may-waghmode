@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on<br><br>An AI-powered WhatsApp invoice automation SaaS for Indian SMBs<br><br>👯 I'm looking to collaborate on<br><br>AI/ML projects, SaaS tools, or fintech applications — especially anything with real-world impact<br><br>🤝 I'm looking for help with<br><br>Breaking into SDE & Data Science internships at top finance and tech firms<br><br>🌱 I'm currently learning<br><br>Artificial Intelligence, IBM Full Stack Development, and Fintech fundamentals
+Hi , My Name is Mayur Waghmode and Im Currently persuing BTECH in CSE from VIT pune<br><br>👯 I'm looking to collaborate on<br><br>AI/ML projects, SaaS tools, or fintech applications — especially anything with real-world impact<br><br>🤝 I'm looking for help with<br><br>Breaking into SDE & Data Science internships at top finance and tech firms<br><br>🌱 I'm currently learning<br><br>Artificial Intelligence, IBM Full Stack Development, and Fintech fundamentals
 
 
 ## 🌐 Socials:
